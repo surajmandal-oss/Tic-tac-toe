@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-image: url("/assets/pexels-ekaterina-bolovtsova-6193936.jpg");
+}
+h1,h2,h3,h4,h5,h6,p,label{
+    margin: 0;
+    padding: 0;
+}
+#body{
+    
+    background-repeat: no-repeat;
+    width: 90%;
+    max-width: 600px;
+    margin: 50px auto 0;
+}
+.head h1{
+    font-family: cursive;
+    text-align: center;
+    margin: 20px 0px;
+    text-shadow: 
+    0 0 10px rgb(0, 255, 255),
+    0 0 20px rgb(0, 255, 255),
+    0 0 40px rgb(0, 255, 255),
+    0 0 80px rgb(0, 255, 255);
+}
+div.score{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+#scoreRefresh{
+    cursor: pointer;
+}
+label{
+    margin: 0px 15px 0px 5px;
+}
+b{
+    margin-left: 5px;
+}
+.center{
+    display: flex;
+    justify-content: center;
+}
+.button{
+    height: 80px;
+    width: 80px;
+    margin: 3px;
+    border: 1.5px solid rgb(0, 0, 0);
+    cursor: pointer;
+}
+.row1 button{
+    background-color: rgb(245, 174, 93);
+}
+.row2 button{
+    background-color: rgb(255, 255, 255);
+}
+.row3 button{
+    background-color: rgb(127, 255, 144);
+}
+.reset button{
+    height: 45px;
+    width: 74px;
+    background-color: rgb(220, 20, 60);
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 13px;
+    cursor: pointer;
+}
+div.reset{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.addbtn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.addbtn h5{
+    color: rgb(5, 55, 255);
+    margin-right: 10px;
+}
+.addbtn i{
+    font-size: 20px;
+    margin-right: 20px;
+}
+button.btnadd{
+    height: 25px;
+    width: 40px;
+    background-color: rgb(196, 116, 227);
+    border: 1.3px solid rgb(0, 0, 0);
+    border-radius: 20px;
+    cursor: pointer;
+}
+.add{
+    display: flex;
+    justify-content: center;
+    display: none;
+}
+.add-container {
+    width: 212px;
+    height: 165px;
+    padding: 20px;
+    background: rgb(255, 255, 255);
+    border-radius: 8px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1), 0px 0px 0px 3px rgb(52, 152, 219), inset 0px 0px 10px rgba(0, 0, 0, 0.1);
+  }
+  .add-header {
+    font-size: x-large;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .add-header h1 {
+    color: rgb(51, 51, 51);
+    font-size: 24px;
+  }
+  .add-input {
+    width: 95%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+    background: rgb(245, 245, 245);
+    border-radius: 4px;
+    box-shadow: inset 0px 1px 3px rgba(0, 0, 0, 0.2);
+  }
+  .add-button {
+    width: 100%;
+    padding: 8px;
+    border: none;
+    background: rgb(52, 152, 219);
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.1), inset 0px 1px 3px rgba(255, 255, 255, 0.5);
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+  .add-button:hover {
+    background: rgb(41, 128, 185);
+    transform: translateY(-2px);
+  }
